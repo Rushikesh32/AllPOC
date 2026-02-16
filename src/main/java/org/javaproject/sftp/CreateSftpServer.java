@@ -1,4 +1,4 @@
-package org.javaproject;
+package org.javaproject.sftp;
 
 import org.apache.sshd.common.file.root.RootedFileSystemProvider;
 import org.apache.sshd.common.session.Session;
